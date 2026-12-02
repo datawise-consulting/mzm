@@ -1,5 +1,5 @@
 state_FIPSes <- c("26")
-county_FIPSes <- list(`099` = "Macomb", `125` = "Oakland", `163` = "Wayne")
+county_FIPSes <- list(`099` = "Macomb", `125` = "Oakland", `163` = "Wayne", `077` = "Kalamazoo", `087` = "Lapeer", `155` = "Shiawassee")
 
 # jurisdictions <- read_excel(
 #   file.path(

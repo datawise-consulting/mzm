@@ -26,7 +26,10 @@ inpath <- file.path(
 counties <- c(
   "macomb",
   "oakland",
-  "wayne"
+  "wayne",
+  "kalamazoo",
+  "shiawassee",
+  "lapeer"
 )
 
 # patterns to keep, not case sensitive
